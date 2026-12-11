@@ -1,13 +1,19 @@
 # Kard offer feature examples
 
-A small React app that renders a list of Kard offers using every display component the offers API can return. It runs against a local mock API, so you can see each offer variation next to the JSON that produced it.
+A small React app that renders a list of Kard offers using every display component the offers API can return. It runs against a mock API, so you can see each offer variation next to the JSON that produced it.
+
+**[Open the live demo](https://kardfinancial.github.io/offer-feature-examples/)**, or run it locally:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the URL Vite prints. Select a card to see its detail view and raw JSON.
+Then open the URL Vite prints.
+
+## Using the demo
+
+Select a card to see its detail view and raw JSON.
 
 Each offer has a guided journey through its states. With an offer selected, use **Next** to act as the cardholder (tap the call to action, make a purchase), **Back** and **Reset** to rewind, or click any step to jump to it. The card, the detail view and the JSON all update to what the API returns at that step. Tapping a button on a card, such as **Activate** or **Get 10%**, advances the journey the same way.
 
@@ -85,6 +91,6 @@ Everything else in `src` is what an integration looks like.
 
 The mock runs entirely in the browser, so the app is a static site. `npm run build` writes it to `dist`, which can be served from any static host and from any path.
 
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and publishes the site to GitHub Pages on every push to `main`. It needs Pages enabled once, under **Settings → Pages → Source: GitHub Actions**.
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) publishes the [live demo](https://kardfinancial.github.io/offer-feature-examples/) to GitHub Pages on every push to `main`.
 
 Full reference: [Extended API integration guide](https://docs.getkard.com/api/integration-guides/extended-api).
