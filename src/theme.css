@@ -1,0 +1,394 @@
+:root {
+  --background: #f5f5f5;
+  --surface: #ffffff;
+  --foreground: #171717;
+  --muted-foreground: #737373;
+  --border: #e5e5e5;
+  --primary: #3454e2;
+  --primary-foreground: #ffffff;
+  --secondary: #eef1fd;
+  --secondary-foreground: #3454e2;
+  --inactive: #a3a3a3;
+  --inactive-fill: #e5e5e5;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font: 14px/1.4 system-ui, sans-serif;
+}
+
+p,
+h2,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.offer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.offer-id {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted-foreground);
+  font-size: 11px;
+}
+
+.inspector {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: calc(100vh - 48px);
+}
+
+.json {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 12px;
+  overflow: auto;
+  border-radius: var(--radius);
+  background: #171717;
+  color: #e5e5e5;
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* Offer card */
+
+.card {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.card[data-selected='true'] {
+  outline: 2px solid var(--primary);
+  outline-offset: -1px;
+}
+
+.card__select {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  cursor: pointer;
+}
+
+.card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.card__name {
+  font-size: 13px;
+}
+
+.card__meta {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.card__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Offer detail */
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.detail__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.detail__header > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail__name {
+  font-size: 16px;
+}
+
+.detail__meta,
+.detail__terms {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.detail .cta {
+  width: 100%;
+  height: 40px;
+}
+
+/* logoFlare */
+
+.logo {
+  position: relative;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+}
+
+.logo__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo__image[data-border='PRIMARY'] {
+  border: 3px solid var(--primary);
+}
+
+.logo__image[data-border='SECONDARY'] {
+  border: 3px solid var(--secondary);
+}
+
+.logo__badge {
+  position: absolute;
+  display: flex;
+}
+
+.logo__badge svg * {
+  fill: var(--primary);
+}
+
+.logo__badge[data-position='TOP_RIGHT'] {
+  top: -4px;
+  right: -6px;
+}
+
+.logo__badge[data-position='TOP_LEFT'] {
+  top: -4px;
+  left: -6px;
+}
+
+.logo__badge[data-position='BOTTOM_RIGHT'] {
+  right: -6px;
+  bottom: -4px;
+}
+
+.logo__badge[data-position='BOTTOM_LEFT'] {
+  bottom: -4px;
+  left: -6px;
+}
+
+/* tags, detailTags */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+}
+
+.tag {
+  padding: 0 6px;
+  border-radius: 6px;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* baseReward, boostedReward */
+
+.reward {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.reward__base {
+  color: var(--muted-foreground);
+}
+
+/* cta */
+
+.cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 80px;
+  height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cta[data-style='PRIMARY'] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.cta[data-style='SECONDARY'] {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+
+.cta:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.cta__icon {
+  display: flex;
+}
+
+.cta__icon svg * {
+  fill: currentColor;
+}
+
+/* progressBar */
+
+.progress {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+}
+
+.progress--row {
+  align-items: center;
+}
+
+.progress--stacked {
+  flex-direction: column;
+  gap: 4px;
+}
+
+.progress__segments {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.progress__segments[data-position='RIGHT'] {
+  justify-content: flex-end;
+}
+
+.progress__segment {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress__track {
+  flex: 1;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--inactive-fill);
+}
+
+.progress__fill {
+  height: 100%;
+  background: var(--primary);
+}
+
+.progress__connector {
+  flex: 1;
+  height: 1px;
+  margin: 0 -8px;
+  background: var(--border);
+}
+
+.progress__labels {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress__label {
+  flex-shrink: 0;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.progress__label[data-active='true'] {
+  color: var(--foreground);
+}
+
+.progress__label[data-active='false'] {
+  color: var(--inactive);
+}
+
+.progress__icon {
+  display: flex;
+  flex-shrink: 0;
+  --icon-fill: var(--inactive-fill);
+  --icon-detail: var(--inactive);
+  --icon-outline: var(--border);
+}
+
+.progress__icon[data-active='true'] {
+  --icon-fill: var(--primary);
+  --icon-detail: var(--primary-foreground);
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .inspector {
+    position: static;
+    height: auto;
+  }
+}
