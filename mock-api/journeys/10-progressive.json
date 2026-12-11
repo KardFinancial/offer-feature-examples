@@ -26,7 +26,7 @@
           "assets": [
             {
               "type": "IMG_VIEW",
-              "url": "/logos/progressive.svg"
+              "url": "logos/progressive.svg"
             }
           ],
           "startDate": "2026-10-01T00:00:00Z",
@@ -112,7 +112,7 @@
           "assets": [
             {
               "type": "IMG_VIEW",
-              "url": "/logos/progressive.svg"
+              "url": "logos/progressive.svg"
             }
           ],
           "startDate": "2026-10-01T00:00:00Z",
@@ -198,7 +198,7 @@
           "assets": [
             {
               "type": "IMG_VIEW",
-              "url": "/logos/progressive.svg"
+              "url": "logos/progressive.svg"
             }
           ],
           "startDate": "2026-10-01T00:00:00Z",

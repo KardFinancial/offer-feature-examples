@@ -1,21 +1,29 @@
-import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
-import type { Connect, Plugin } from 'vite'
+import type { Offer } from '../src/api/types'
 
 interface Journey {
   offerId: string
   feature: string
   summary: string
-  steps: Array<{ label: string; action: string | null; event: string | null; note: string; offer: unknown }>
+  steps: Array<{
+    label: string
+    action: string | null
+    event: string | null
+    note: string
+    offer: Offer | null
+  }>
 }
 
 const OFFERS_PATH = '/v2/issuers/demo-issuer/users/demo-user/offers'
 const JOURNEYS_PATH = '/mock/journeys'
-const JOURNEYS_DIR = join(import.meta.dirname, 'journeys')
 
-const journeys: Array<Journey> = readdirSync(JOURNEYS_DIR)
+const journeyFiles = import.meta.glob<Journey>('./journeys/*.json', {
+  eager: true,
+  import: 'default',
+})
+
+const journeys = Object.keys(journeyFiles)
   .sort()
-  .map((file) => JSON.parse(readFileSync(join(JOURNEYS_DIR, file), 'utf8')))
+  .map((file) => journeyFiles[file])
 
 const currentStep = new Map(journeys.map((journey) => [journey.offerId, 0]))
 
@@ -70,21 +78,12 @@ function route(method: string, pathname: string) {
   return undefined
 }
 
-const respond: Connect.NextHandleFunction = (req, res, next) => {
-  const { pathname } = new URL(req.url ?? '', 'http://localhost')
-  const body = route(req.method ?? 'GET', pathname)
+const realFetch = window.fetch
 
-  if (body === undefined) return next()
-  res.setHeader('Content-Type', 'application/json')
-  res.end(JSON.stringify(body))
+window.fetch = async (input, init) => {
+  const request = new Request(input, init)
+  const body = route(request.method, new URL(request.url).pathname)
+
+  if (body === undefined) return realFetch(input, init)
+  return Response.json(body)
 }
-
-export const mockApi = (): Plugin => ({
-  name: 'mock-api',
-  configureServer: (server) => {
-    server.middlewares.use(respond)
-  },
-  configurePreviewServer: (server) => {
-    server.middlewares.use(respond)
-  },
-})

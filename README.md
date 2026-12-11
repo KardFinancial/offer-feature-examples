@@ -72,13 +72,17 @@ Each file in [`mock-api/journeys`](mock-api/journeys) holds one offer and the pa
 
 Two folders exist only to drive the demo and are not part of an integration:
 
-- [`mock-api`](mock-api) serves the sample payloads at the real API paths and remembers which step each offer is on.
+- [`mock-api`](mock-api) answers the app's `fetch` calls in the browser with the sample payloads and remembers which step each offer is on. It is installed by the first import in [`src/main.tsx`](src/main.tsx).
 - [`src/demo`](src/demo) is the journey stepper and its calls to the mock's `/mock/journeys` endpoints.
 
 Everything else in `src` is what an integration looks like.
 
 ## Using the real API
 
-[`src/api/client.ts`](src/api/client.ts) is the only file that talks to the API. To point it at Kard, use your API base URL, issuer ID and user ID, and add your `Authorization` header. The `supportedComponents` query parameter tells the API which components your app can render; the mock ignores it and always returns all of them.
+[`src/api/client.ts`](src/api/client.ts) is the only file that talks to the API. To point it at Kard, remove the `mock-api` import from [`src/main.tsx`](src/main.tsx), use your API base URL, issuer ID and user ID, and add your `Authorization` header. The `supportedComponents` query parameter tells the API which components your app can render; the mock ignores it and always returns all of them.
+
+## Hosting the demo
+
+The mock runs entirely in the browser, so the app is a static site. `npm run build` writes it to `dist`, which can be served from any static host and from any path.
 
 Full reference: [Extended API integration guide](https://docs.getkard.com/api/integration-guides/extended-api).
