@@ -85,4 +85,6 @@ Everything else in `src` is what an integration looks like.
 
 The mock runs entirely in the browser, so the app is a static site. `npm run build` writes it to `dist`, which can be served from any static host and from any path.
 
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and publishes the site to GitHub Pages on every push to `main`. It needs Pages enabled once, under **Settings → Pages → Source: GitHub Actions**.
+
 Full reference: [Extended API integration guide](https://docs.getkard.com/api/integration-guides/extended-api).
