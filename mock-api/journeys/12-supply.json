@@ -1,0 +1,100 @@
+{
+  "offerId": "supply",
+  "feature": "Limited supply (redemptions)",
+  "summary": "A pool of redemptions shared by every cardholder. The API tags it \"Limited supply\" and counts down what remains.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "supply",
+        "attributes": {
+          "name": "Stride Athletics",
+          "description": "Stride Athletics sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 15
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/supply.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Only 2 redemptions remain",
+            "longDescription": "Only 2 redemptions remain. This offer ends once all available redemptions have been claimed.",
+            "baseReward": "15% cash back",
+            "tags": [
+              "Limited supply"
+            ],
+            "detailTags": [
+              "Limited supply"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "supply",
+        "attributes": {
+          "name": "Stride Athletics",
+          "description": "Stride Athletics sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 15
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/supply.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Only 1 redemptions remain",
+            "longDescription": "Only 1 redemptions remain. This offer ends once all available redemptions have been claimed.",
+            "baseReward": "15% cash back",
+            "tags": [
+              "Limited supply"
+            ],
+            "detailTags": [
+              "Limited supply"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: its limited supply is used up.",
+      "offer": null
+    }
+  ]
+}

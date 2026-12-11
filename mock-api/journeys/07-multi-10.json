@@ -1,0 +1,554 @@
+{
+  "offerId": "multi-10",
+  "feature": "Multi-use, 10 redemptions (continuous)",
+  "summary": "Earns up to 10 times. Above 5 redemptions the progressBar is continuous instead of segmented.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 3,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 4,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 5,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 6,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 7,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 8,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "multi-10",
+        "attributes": {
+          "name": "Morning Roast",
+          "description": "Morning Roast sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 3
+          },
+          "maxRedemptions": 10,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/multi-10.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Use up to 10 times",
+            "longDescription": "Earn 3% cash back at Morning Roast with your eligible card. Offer is redeemable up to 10 times and valid for in-store purchases only.",
+            "baseReward": "3% cash back",
+            "progressBar": {
+              "total": 10,
+              "currentProgress": 9,
+              "label": "",
+              "segmented": false,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: the cardholder has earned every reward it offers.",
+      "offer": null
+    }
+  ]
+}

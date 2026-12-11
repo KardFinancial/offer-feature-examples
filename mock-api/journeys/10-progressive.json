@@ -1,0 +1,272 @@
+{
+  "offerId": "progressive",
+  "feature": "Progressive tiers",
+  "summary": "Each redemption unlocks a higher reward tier. The progressBar labels every tier with its reward.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive",
+        "attributes": {
+          "name": "Bullseye Market",
+          "description": "Bullseye Market sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 2
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more with each purchase",
+            "longDescription": "Earn 2% cash back at Bullseye Market with your eligible card. Offer is valid for online and in-store purchases.",
+            "baseReward": "2% cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "2%",
+                      "description": ""
+                    },
+                    {
+                      "title": "4%",
+                      "description": ""
+                    },
+                    {
+                      "title": "6%",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW",
+                  "icon": "<svg width=\"20\" height=\"20\" fill=\"none\"><path fill=\"var(--icon-outline, currentColor)\" d=\"M16 10a6 6 0 1 0-12 0 6 6 0 0 0 12 0\"/><path fill=\"var(--icon-fill, none)\" d=\"M15 10a5 5 0 1 0-10 0 5 5 0 0 0 10 0\"/></svg>",
+                  "separator": "LINE"
+                },
+                "progress": [
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive",
+        "attributes": {
+          "name": "Bullseye Market",
+          "description": "Bullseye Market sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 2
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more with each purchase",
+            "longDescription": "Earn 4% cash back at Bullseye Market with your eligible card. Offer is valid for online and in-store purchases.",
+            "baseReward": "4% cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "2%",
+                      "description": ""
+                    },
+                    {
+                      "title": "4%",
+                      "description": ""
+                    },
+                    {
+                      "title": "6%",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW",
+                  "icon": "<svg width=\"20\" height=\"20\" fill=\"none\"><path fill=\"var(--icon-outline, currentColor)\" d=\"M16 10a6 6 0 1 0-12 0 6 6 0 0 0 12 0\"/><path fill=\"var(--icon-fill, none)\" d=\"M15 10a5 5 0 1 0-10 0 5 5 0 0 0 10 0\"/></svg>",
+                  "separator": "LINE"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive",
+        "attributes": {
+          "name": "Bullseye Market",
+          "description": "Bullseye Market sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 2
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more with each purchase",
+            "longDescription": "Earn 6% cash back at Bullseye Market with your eligible card. Offer is valid for online and in-store purchases.",
+            "baseReward": "6% cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "2%",
+                      "description": ""
+                    },
+                    {
+                      "title": "4%",
+                      "description": ""
+                    },
+                    {
+                      "title": "6%",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW",
+                  "icon": "<svg width=\"20\" height=\"20\" fill=\"none\"><path fill=\"var(--icon-outline, currentColor)\" d=\"M16 10a6 6 0 1 0-12 0 6 6 0 0 0 12 0\"/><path fill=\"var(--icon-fill, none)\" d=\"M15 10a5 5 0 1 0-10 0 5 5 0 0 0 10 0\"/></svg>",
+                  "separator": "LINE"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: the cardholder has earned every reward it offers.",
+      "offer": null
+    }
+  ]
+}

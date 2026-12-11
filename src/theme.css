@@ -26,7 +26,8 @@ body {
 
 p,
 h2,
-ul {
+ul,
+ol {
   margin: 0;
   padding: 0;
 }
@@ -64,7 +65,7 @@ ul {
 
 .json {
   flex: 1;
-  min-height: 0;
+  min-height: 120px;
   margin: 0;
   padding: 12px;
   overflow: auto;
@@ -74,6 +75,81 @@ ul {
   font-size: 11px;
   white-space: pre-wrap;
   word-break: break-all;
+}
+
+.offer-gone {
+  width: 100%;
+  padding: 16px;
+  border: 1px dashed var(--inactive);
+  border-radius: var(--radius);
+  background: none;
+  color: var(--muted-foreground);
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Journey stepper */
+
+.journey {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.journey__feature {
+  font-size: 16px;
+}
+
+.journey__summary,
+.journey__note {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.journey__steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+}
+
+.journey__step,
+.journey__controls button {
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--foreground);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.journey__step[aria-current='step'] {
+  border-color: var(--foreground);
+  background: var(--foreground);
+  color: var(--surface);
+}
+
+.journey__controls {
+  display: flex;
+  gap: 8px;
+}
+
+.journey__controls button {
+  border-radius: 6px;
+}
+
+.journey__controls button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.journey__controls .journey__next {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
 }
 
 /* Offer card */
@@ -90,7 +166,8 @@ ul {
   background: var(--surface);
 }
 
-.card[data-selected='true'] {
+.card[data-selected='true'],
+.offer-gone[data-selected='true'] {
   outline: 2px solid var(--primary);
   outline-offset: -1px;
 }

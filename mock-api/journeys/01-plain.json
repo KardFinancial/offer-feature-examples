@@ -1,0 +1,83 @@
+{
+  "offerId": "plain",
+  "feature": "Plain (multi-use)",
+  "summary": "A standard cash-back offer. Every qualifying purchase earns; there is nothing for the cardholder to do.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "plain",
+        "attributes": {
+          "name": "Corner Bakehouse",
+          "description": "Corner Bakehouse sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 5
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/plain.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Multi-use",
+            "longDescription": "Earn 5% cash back at Corner Bakehouse with your eligible card. Offer is valid for online and in-store purchases.",
+            "baseReward": "5% cash back"
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "plain",
+        "attributes": {
+          "name": "Corner Bakehouse",
+          "description": "Corner Bakehouse sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 5
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/plain.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Multi-use",
+            "longDescription": "Earn 5% cash back at Corner Bakehouse with your eligible card. Offer is valid for online and in-store purchases.",
+            "baseReward": "5% cash back"
+          }
+        }
+      }
+    }
+  ]
+}

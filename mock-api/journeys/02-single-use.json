@@ -1,0 +1,51 @@
+{
+  "offerId": "single-use",
+  "feature": "Single-use",
+  "summary": "Pays out once. After the first reward the offer drops out of the response.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "single-use",
+        "attributes": {
+          "name": "Daily Grind Coffee",
+          "description": "Daily Grind Coffee sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 3
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/single-use.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Single-use",
+            "longDescription": "Earn $3.00 cash back at Daily Grind Coffee with your eligible card. Offer is redeemable once and valid for in-store purchases only.",
+            "baseReward": "$3.00 cash back"
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: it was single use and has paid out.",
+      "offer": null
+    }
+  ]
+}

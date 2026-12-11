@@ -1,72 +1,32 @@
 {
-  "/v2/issuers/demo-issuer/users/demo-user/offers/activate/activate": {
-    "data": {
-      "type": "attribution",
-      "id": "activate-activate"
-    },
-    "included": [
-      {
+  "offerId": "kitchen-sink",
+  "feature": "Everything (activate + boost + 3 redemptions + supply)",
+  "summary": "Activation, boost, a 3-redemption tracker, and limited supply on one offer: every component in play.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
         "type": "standardOffer",
-        "id": "activate",
+        "id": "kitchen-sink",
         "attributes": {
-          "name": "Thread & Needle",
-          "description": "Thread & Needle sample offer.",
+          "name": "Dash Delivery",
+          "description": "Dash Delivery sample offer.",
           "terms": "Sample terms. Excludes gift cards and taxes.",
           "purchaseChannel": [
             "ONLINE"
           ],
           "userReward": {
             "type": "PERCENT",
-            "value": 10
-          },
-          "assets": [
-            {
-              "type": "IMG_VIEW",
-              "url": "/logos/activate.svg"
-            }
-          ],
-          "startDate": "2026-10-01T00:00:00Z",
-          "expirationDate": "2027-12-31T23:59:59Z",
-          "websiteUrl": "https://example.com",
-          "isTargeted": false,
-          "components": {
-            "shortDescription": "Multi-use",
-            "longDescription": "Earn 10% cash back at Thread & Needle with your eligible card. Offer is valid for online purchases only.",
-            "baseReward": "10% cash back",
-            "tags": [],
-            "detailTags": [
-              "Activated"
-            ]
-          }
-        }
-      }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/boost/boost": {
-    "data": {
-      "type": "attribution",
-      "id": "boost-boost"
-    },
-    "included": [
-      {
-        "type": "standardOffer",
-        "id": "boost",
-        "attributes": {
-          "name": "Greens & Grains",
-          "description": "Greens & Grains sample offer.",
-          "terms": "Sample terms. Excludes gift cards and taxes.",
-          "purchaseChannel": [
-            "ONLINE",
-            "INSTORE"
-          ],
-          "userReward": {
-            "type": "PERCENT",
             "value": 5
           },
+          "maxRedemptions": 3,
           "assets": [
             {
               "type": "IMG_VIEW",
-              "url": "/logos/boost.svg"
+              "url": "/logos/kitchen-sink.svg"
             }
           ],
           "startDate": "2026-10-01T00:00:00Z",
@@ -74,187 +34,75 @@
           "websiteUrl": "https://example.com",
           "isTargeted": false,
           "components": {
-            "shortDescription": "Multi-use",
-            "longDescription": "Earn 10% cash back at Greens & Grains with your eligible card. Offer is valid for online and in-store purchases.",
-            "baseReward": "5",
-            "tags": [],
-            "detailTags": [
-              "Boosted 10%"
+            "shortDescription": "Only 1.5k redemptions remain",
+            "longDescription": "Only 1.5k redemptions remain. This offer ends once all available redemptions have been claimed.",
+            "baseReward": "5% cash back",
+            "tags": [
+              "Limited supply"
             ],
-            "boostedReward": "10% cash back",
-            "logoFlare": {
-              "borderColor": "PRIMARY",
-              "badge": {
-                "icon": "<svg width=\"19\" height=\"19\" viewBox=\"0 0 19 19\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.5295 2.32253C10.5295 2.16735 10.4383 2.02716 10.2978 1.96637C10.1573 1.90558 9.99464 1.93594 9.88455 2.0435L8.52992 3.36704C6.51298 5.33768 4.80873 7.61397 3.47781 10.1149C3.44648 10.1711 3.42859 10.2361 3.42859 10.3053C3.42859 10.5191 3.59915 10.6924 3.80954 10.6924H7.09335V16.258C7.09335 16.4113 7.18237 16.5502 7.32036 16.6121C7.45835 16.674 7.61932 16.6474 7.73084 16.5442L8.33695 15.9832C10.4586 14.0193 12.2592 11.7248 13.6711 9.18577L14.046 8.51156C14.1126 8.39171 14.1116 8.24492 14.0433 8.12603C13.9751 8.00713 13.8498 7.93403 13.7143 7.93403H10.5295V2.32253Z\" fill=\"#3454E2\" stroke=\"white\" stroke-width=\"0.5\" stroke-linejoin=\"round\"/></svg>",
-                "position": "TOP_RIGHT"
-              }
-            }
-          }
-        }
-      }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/activate-boost/activate": {
-    "data": {
-      "type": "attribution",
-      "id": "activate-boost-activate"
-    },
-    "included": [
-      {
-        "type": "standardOffer",
-        "id": "activate-boost",
-        "attributes": {
-          "name": "Casa Burrito",
-          "description": "Casa Burrito sample offer.",
-          "terms": "Sample terms. Excludes gift cards and taxes.",
-          "purchaseChannel": [
-            "INSTORE"
-          ],
-          "userReward": {
-            "type": "PERCENT",
-            "value": 4
-          },
-          "assets": [
-            {
-              "type": "IMG_VIEW",
-              "url": "/logos/activate-boost.svg"
-            }
-          ],
-          "startDate": "2026-10-01T00:00:00Z",
-          "expirationDate": "2027-12-31T23:59:59Z",
-          "websiteUrl": "https://example.com",
-          "isTargeted": false,
-          "components": {
-            "shortDescription": "Multi-use",
-            "longDescription": "Earn 4% cash back at Casa Burrito with your eligible card. Offer is valid for in-store purchases only.",
-            "baseReward": "4% cash back",
-            "tags": [],
             "detailTags": [
-              "Boosted 12%"
+              "Limited supply"
             ],
             "cta": {
-              "buttonText": "Get 12%",
-              "buttonStyle": "SECONDARY",
+              "buttonText": "Activate",
+              "buttonStyle": "PRIMARY",
               "action": {
-                "url": "/v2/issuers/demo-issuer/users/demo-user/offers/activate-boost/boost?include=offer&supportedComponents=shortDescription&supportedComponents=longDescription&supportedComponents=baseReward&supportedComponents=boostedReward&supportedComponents=cta&supportedComponents=tags&supportedComponents=detailTags&supportedComponents=logoFlare&supportedComponents=progressBar",
+                "url": "/v2/issuers/demo-issuer/users/demo-user/offers/kitchen-sink/activate?include=offer&supportedComponents=shortDescription&supportedComponents=longDescription&supportedComponents=baseReward&supportedComponents=boostedReward&supportedComponents=cta&supportedComponents=tags&supportedComponents=detailTags&supportedComponents=logoFlare&supportedComponents=progressBar",
                 "method": "POST"
+              }
+            },
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
               },
-              "startIcon": "<svg width=\"10\" height=\"13\" viewBox=\"0 0 10 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.21333 0.333342C6.21333 0.199709 6.13353 0.0789936 6.01057 0.026647C5.88762 -0.0256995 5.74529 0.000442316 5.64896 0.093064L4.46366 1.23278C2.69884 2.92972 1.20763 4.88986 0.0430706 7.04343C0.0156519 7.09185 0 7.14782 0 7.20743C0 7.39153 0.149238 7.54077 0.333333 7.54077H3.20667V12.3333C3.20667 12.4653 3.28456 12.5849 3.4053 12.6382C3.52604 12.6916 3.66689 12.6687 3.76447 12.5798L4.29481 12.0967C6.15129 10.4055 7.72678 8.42972 8.96216 6.24335L9.29021 5.66278C9.34852 5.55958 9.34764 5.43317 9.2879 5.33079C9.22816 5.22842 9.11854 5.16547 9 5.16547H6.21333V0.333342Z\" fill=\"#3454E2\"/></svg>"
-            }
-          }
-        }
-      }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/activate-boost/boost": {
-    "data": {
-      "type": "attribution",
-      "id": "activate-boost-boost"
-    },
-    "included": [
-      {
-        "type": "standardOffer",
-        "id": "activate-boost",
-        "attributes": {
-          "name": "Casa Burrito",
-          "description": "Casa Burrito sample offer.",
-          "terms": "Sample terms. Excludes gift cards and taxes.",
-          "purchaseChannel": [
-            "INSTORE"
-          ],
-          "userReward": {
-            "type": "PERCENT",
-            "value": 4
-          },
-          "assets": [
-            {
-              "type": "IMG_VIEW",
-              "url": "/logos/activate-boost.svg"
-            }
-          ],
-          "startDate": "2026-10-01T00:00:00Z",
-          "expirationDate": "2027-12-31T23:59:59Z",
-          "websiteUrl": "https://example.com",
-          "isTargeted": false,
-          "components": {
-            "shortDescription": "Multi-use",
-            "longDescription": "Earn 12% cash back at Casa Burrito with your eligible card. Offer is valid for in-store purchases only.",
-            "baseReward": "4",
-            "tags": [],
-            "detailTags": [
-              "Boosted 12%"
-            ],
-            "boostedReward": "12% cash back",
-            "logoFlare": {
-              "borderColor": "PRIMARY",
-              "badge": {
-                "icon": "<svg width=\"19\" height=\"19\" viewBox=\"0 0 19 19\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.5295 2.32253C10.5295 2.16735 10.4383 2.02716 10.2978 1.96637C10.1573 1.90558 9.99464 1.93594 9.88455 2.0435L8.52992 3.36704C6.51298 5.33768 4.80873 7.61397 3.47781 10.1149C3.44648 10.1711 3.42859 10.2361 3.42859 10.3053C3.42859 10.5191 3.59915 10.6924 3.80954 10.6924H7.09335V16.258C7.09335 16.4113 7.18237 16.5502 7.32036 16.6121C7.45835 16.674 7.61932 16.6474 7.73084 16.5442L8.33695 15.9832C10.4586 14.0193 12.2592 11.7248 13.6711 9.18577L14.046 8.51156C14.1126 8.39171 14.1116 8.24492 14.0433 8.12603C13.9751 8.00713 13.8498 7.93403 13.7143 7.93403H10.5295V2.32253Z\" fill=\"#3454E2\" stroke=\"white\" stroke-width=\"0.5\" stroke-linejoin=\"round\"/></svg>",
-                "position": "TOP_RIGHT"
+              "segments": {
+                "default": {
+                  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"none\"><rect width=\"20\" height=\"20\" fill=\"var(--icon-fill, #3454e2)\" rx=\"10\"/><path stroke=\"var(--icon-detail, #fff)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m14 7-5.5 5.5L6 10\"/></svg>",
+                  "position": "LEFT",
+                  "selection": "CURRENT"
+                },
+                "details": {
+                  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"none\"><rect width=\"20\" height=\"20\" fill=\"var(--icon-fill, #3454e2)\" rx=\"10\"/><path stroke=\"var(--icon-detail, #fff)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m14 7-5.5 5.5L6 10\"/></svg>",
+                  "position": "RIGHT",
+                  "selection": "CURRENT"
+                },
+                "progress": [
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
               }
             }
           }
         }
       }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/activate-boost--activated/boost": {
-    "data": {
-      "type": "attribution",
-      "id": "activate-boost--activated-boost"
     },
-    "included": [
-      {
-        "type": "standardOffer",
-        "id": "activate-boost--activated",
-        "attributes": {
-          "name": "Casa Burrito",
-          "description": "Casa Burrito sample offer.",
-          "terms": "Sample terms. Excludes gift cards and taxes.",
-          "purchaseChannel": [
-            "INSTORE"
-          ],
-          "userReward": {
-            "type": "PERCENT",
-            "value": 4
-          },
-          "assets": [
-            {
-              "type": "IMG_VIEW",
-              "url": "/logos/activate-boost.svg"
-            }
-          ],
-          "startDate": "2026-10-01T00:00:00Z",
-          "expirationDate": "2027-12-31T23:59:59Z",
-          "websiteUrl": "https://example.com",
-          "isTargeted": false,
-          "components": {
-            "shortDescription": "Multi-use",
-            "longDescription": "Earn 12% cash back at Casa Burrito with your eligible card. Offer is valid for in-store purchases only.",
-            "baseReward": "4",
-            "tags": [],
-            "detailTags": [
-              "Boosted 12%"
-            ],
-            "boostedReward": "12% cash back",
-            "logoFlare": {
-              "borderColor": "PRIMARY",
-              "badge": {
-                "icon": "<svg width=\"19\" height=\"19\" viewBox=\"0 0 19 19\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.5295 2.32253C10.5295 2.16735 10.4383 2.02716 10.2978 1.96637C10.1573 1.90558 9.99464 1.93594 9.88455 2.0435L8.52992 3.36704C6.51298 5.33768 4.80873 7.61397 3.47781 10.1149C3.44648 10.1711 3.42859 10.2361 3.42859 10.3053C3.42859 10.5191 3.59915 10.6924 3.80954 10.6924H7.09335V16.258C7.09335 16.4113 7.18237 16.5502 7.32036 16.6121C7.45835 16.674 7.61932 16.6474 7.73084 16.5442L8.33695 15.9832C10.4586 14.0193 12.2592 11.7248 13.6711 9.18577L14.046 8.51156C14.1126 8.39171 14.1116 8.24492 14.0433 8.12603C13.9751 8.00713 13.8498 7.93403 13.7143 7.93403H10.5295V2.32253Z\" fill=\"#3454E2\" stroke=\"white\" stroke-width=\"0.5\" stroke-linejoin=\"round\"/></svg>",
-                "position": "TOP_RIGHT"
-              }
-            }
-          }
-        }
-      }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/kitchen-sink/activate": {
-    "data": {
-      "type": "attribution",
-      "id": "kitchen-sink-activate"
-    },
-    "included": [
-      {
+    {
+      "label": "Activated",
+      "action": "Tap “Activate”",
+      "event": "activate",
+      "note": "Your app called cta.action.url (POST /v2/issuers/demo-issuer/users/demo-user/offers/kitchen-sink/activate) and rendered the offer from the response.",
+      "offer": {
         "type": "standardOffer",
         "id": "kitchen-sink",
         "attributes": {
@@ -343,15 +191,13 @@
           }
         }
       }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/kitchen-sink/boost": {
-    "data": {
-      "type": "attribution",
-      "id": "kitchen-sink-boost"
     },
-    "included": [
-      {
+    {
+      "label": "Boosted",
+      "action": "Tap “Get 10%”",
+      "event": "boost",
+      "note": "Your app called cta.action.url (POST /v2/issuers/demo-issuer/users/demo-user/offers/kitchen-sink/boost) and rendered the offer from the response.",
+      "offer": {
         "type": "standardOffer",
         "id": "kitchen-sink",
         "attributes": {
@@ -439,17 +285,15 @@
           }
         }
       }
-    ]
-  },
-  "/v2/issuers/demo-issuer/users/demo-user/offers/kitchen-sink--activated/boost": {
-    "data": {
-      "type": "attribution",
-      "id": "kitchen-sink--activated-boost"
     },
-    "included": [
-      {
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
         "type": "standardOffer",
-        "id": "kitchen-sink--activated",
+        "id": "kitchen-sink",
         "attributes": {
           "name": "Dash Delivery",
           "description": "Dash Delivery sample offer.",
@@ -492,7 +336,7 @@
             },
             "progressBar": {
               "total": 3,
-              "currentProgress": 0,
+              "currentProgress": 1,
               "label": "",
               "segmented": true,
               "labels": {
@@ -518,7 +362,7 @@
                 },
                 "progress": [
                   {
-                    "completed": 0,
+                    "completed": 1,
                     "total": 1
                   },
                   {
@@ -535,6 +379,107 @@
           }
         }
       }
-    ]
-  }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "kitchen-sink",
+        "attributes": {
+          "name": "Dash Delivery",
+          "description": "Dash Delivery sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 5
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/kitchen-sink.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Only 1.5k redemptions remain",
+            "longDescription": "Only 1.5k redemptions remain. This offer ends once all available redemptions have been claimed.",
+            "baseReward": "5",
+            "tags": [
+              "Limited supply"
+            ],
+            "detailTags": [
+              "Limited supply"
+            ],
+            "boostedReward": "10% cash back",
+            "logoFlare": {
+              "borderColor": "PRIMARY",
+              "badge": {
+                "icon": "<svg width=\"19\" height=\"19\" viewBox=\"0 0 19 19\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.5295 2.32253C10.5295 2.16735 10.4383 2.02716 10.2978 1.96637C10.1573 1.90558 9.99464 1.93594 9.88455 2.0435L8.52992 3.36704C6.51298 5.33768 4.80873 7.61397 3.47781 10.1149C3.44648 10.1711 3.42859 10.2361 3.42859 10.3053C3.42859 10.5191 3.59915 10.6924 3.80954 10.6924H7.09335V16.258C7.09335 16.4113 7.18237 16.5502 7.32036 16.6121C7.45835 16.674 7.61932 16.6474 7.73084 16.5442L8.33695 15.9832C10.4586 14.0193 12.2592 11.7248 13.6711 9.18577L14.046 8.51156C14.1126 8.39171 14.1116 8.24492 14.0433 8.12603C13.9751 8.00713 13.8498 7.93403 13.7143 7.93403H10.5295V2.32253Z\" fill=\"#3454E2\" stroke=\"white\" stroke-width=\"0.5\" stroke-linejoin=\"round\"/></svg>",
+                "position": "TOP_RIGHT"
+              }
+            },
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "details": {
+                  "left": "Redemptions",
+                  "right": ""
+                },
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"none\"><rect width=\"20\" height=\"20\" fill=\"var(--icon-fill, #3454e2)\" rx=\"10\"/><path stroke=\"var(--icon-detail, #fff)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m14 7-5.5 5.5L6 10\"/></svg>",
+                  "position": "LEFT",
+                  "selection": "CURRENT"
+                },
+                "details": {
+                  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"none\"><rect width=\"20\" height=\"20\" fill=\"var(--icon-fill, #3454e2)\" rx=\"10\"/><path stroke=\"var(--icon-detail, #fff)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m14 7-5.5 5.5L6 10\"/></svg>",
+                  "position": "RIGHT",
+                  "selection": "CURRENT"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: the cardholder has earned every reward it offers.",
+      "offer": null
+    }
+  ]
 }

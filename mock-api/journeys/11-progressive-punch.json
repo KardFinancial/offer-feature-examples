@@ -1,0 +1,770 @@
+{
+  "offerId": "progressive-punch",
+  "feature": "Progressive punch card",
+  "summary": "A punch card whose reward grows with every card completed.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $2.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$2.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 0,
+                    "total": 3
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $2.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$2.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 3
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $2.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$2.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 2,
+                    "total": 3
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $4.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 3
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $4.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 3
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $4.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 2,
+                    "total": 3
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $8.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$8.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 3
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $8.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$8.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 3
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "progressive-punch",
+        "attributes": {
+          "name": "Hearth Bread Co",
+          "description": "Hearth Bread Co sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 2
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/progressive-punch.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Earn more every 3 qualifying purchases",
+            "longDescription": "Earn a reward every 3 qualifying purchases — and each reward boosts your cash back. Earn $8.00 cash back at Hearth Bread Co with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$8.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": ""
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "FULL_WIDTH",
+                  "labels": [
+                    {
+                      "title": "$2.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$4.00",
+                      "description": ""
+                    },
+                    {
+                      "title": "$8.00",
+                      "description": ""
+                    }
+                  ],
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 2,
+                    "total": 3
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: the cardholder has earned every reward it offers.",
+      "offer": null
+    }
+  ]
+}

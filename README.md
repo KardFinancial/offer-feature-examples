@@ -7,7 +7,9 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints. Select a card to see its detail view and raw JSON. Buttons such as **Activate** and **Get 10%** call the mock API and the card updates from the response.
+Open the URL Vite prints. Select a card to see its detail view and raw JSON.
+
+Each offer has a guided journey through its states. With an offer selected, use **Next** to act as the cardholder (tap the call to action, make a purchase), **Back** and **Reset** to rewind, or click any step to jump to it. The card, the detail view and the JSON all update to what the API returns at that step. Tapping a button on a card, such as **Activate** or **Get 10%**, advances the journey the same way.
 
 ## How rendering works
 
@@ -45,43 +47,35 @@ A `cta` carries the request to make when the cardholder taps it: `cta.action.url
 
 ## Sample offers
 
-The mock API serves [`mock-api/offers.json`](mock-api/offers.json) for the offer list and [`mock-api/actions.json`](mock-api/actions.json) for CTA actions. Each card in the app is labelled with its offer `id`.
+Each file in [`mock-api/journeys`](mock-api/journeys) holds one offer and the payload the API returns at every step of its journey.
 
-| Offer `id` | Feature | State |
+| Offer `id` | Feature | Journey after the first load |
 | --- | --- | --- |
-| `plain` | Plain (multi-use) | initial |
-| `single-use` | Single-use | initial |
-| `activate` | Activation required | initial |
-| `activate--activated` | Activation required | activated |
-| `boost` | Boost | initial |
-| `boost--boosted` | Boost | boosted |
-| `activate-boost` | Activation + boost | initial |
-| `activate-boost--activated` | Activation + boost | activated |
-| `activate-boost--activated-boosted` | Activation + boost | activated + boosted |
-| `multi-3` | Multi-use, 3 redemptions (segmented) | 0 of 3 |
-| `multi-3--1-of-3` | Multi-use, 3 redemptions (segmented) | 1 of 3 |
-| `multi-10` | Multi-use, 10 redemptions (continuous) | 0 of 10 |
-| `multi-10--4-of-10` | Multi-use, 10 redemptions (continuous) | 4 of 10 |
-| `punch-1` | Punch card, single reward | 0 of 4 |
-| `punch-1--3-of-4` | Punch card, single reward | 3 of 4 |
-| `punch-3` | Punch card, 3 rewards | 0 of 3 |
-| `punch-3--2-of-3` | Punch card, 3 rewards | 2 of 3 |
-| `punch-3--1-reward-1-of-3` | Punch card, 3 rewards | 1 reward, 1 of 3 |
-| `progressive` | Progressive tiers | tier 1 |
-| `progressive--tier-2` | Progressive tiers | tier 2 |
-| `progressive--tier-3` | Progressive tiers | tier 3 |
-| `progressive-punch` | Progressive punch card | 0 of 3 |
-| `progressive-punch--tier-1-2-of-3` | Progressive punch card | tier 1, 2 of 3 |
-| `progressive-punch--tier-2-1-of-3` | Progressive punch card | tier 2, 1 of 3 |
-| `supply` | Limited supply (redemptions) | 2 left |
-| `supply--1-left` | Limited supply (redemptions) | 1 left |
-| `supply-amount` | Limited supply (reward $) | $12.5k left |
-| `kitchen-sink` | Everything (activate + boost + 3 redemptions + supply) | initial |
-| `kitchen-sink--activated` | Everything (activate + boost + 3 redemptions + supply) | activated |
-| `kitchen-sink--activated-boosted` | Everything (activate + boost + 3 redemptions + supply) | activated + boosted |
-| `kitchen-sink--boosted-2-of-3` | Everything (activate + boost + 3 redemptions + supply) | boosted, 2 of 3 |
+| `plain` | Plain (multi-use) | Reward |
+| `single-use` | Single-use | Reward → no longer returned |
+| `activate` | Activation required | Activated → Reward |
+| `boost` | Boost | Boosted → Reward |
+| `activate-boost` | Activation + boost | Activated → Boosted → Reward |
+| `multi-3` | Multi-use, 3 redemptions (segmented) | Reward → Reward → Reward → no longer returned |
+| `multi-10` | Multi-use, 10 redemptions (continuous) | Reward → Reward → Reward → Reward → Reward → Reward → Reward → Reward → Reward → Reward → no longer returned |
+| `punch-1` | Punch card, single reward | Purchase → Purchase → Purchase → Reward → no longer returned |
+| `punch-3` | Punch card, 3 rewards | Purchase → Purchase → Reward → Purchase → Purchase → Reward → Purchase → Purchase → Reward → no longer returned |
+| `progressive` | Progressive tiers | Reward → Reward → Reward → no longer returned |
+| `progressive-punch` | Progressive punch card | Purchase → Purchase → Reward → Purchase → Purchase → Reward → Purchase → Purchase → Reward → no longer returned |
+| `supply` | Limited supply (redemptions) | Reward → Reward → no longer returned |
+| `supply-amount` | Limited supply (reward $) | Reward |
+| `kitchen-sink` | Everything (activate + boost + 3 redemptions + supply) | Activated → Boosted → Reward → Reward → Reward → no longer returned |
 
-An offer that has paid out all of its rewards, or whose supply has run out, is no longer returned by the API, so those states have no sample.
+"Reward" is a purchase that earned a reward. An offer that has paid out all of its rewards, or whose supply has run out, is no longer returned by the API.
+
+## What is demo scaffolding
+
+Two folders exist only to drive the demo and are not part of an integration:
+
+- [`mock-api`](mock-api) serves the sample payloads at the real API paths and remembers which step each offer is on.
+- [`src/demo`](src/demo) is the journey stepper and its calls to the mock's `/mock/journeys` endpoints.
+
+Everything else in `src` is what an integration looks like.
 
 ## Using the real API
 

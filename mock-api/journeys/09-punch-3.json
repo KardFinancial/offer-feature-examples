@@ -1,0 +1,644 @@
+{
+  "offerId": "punch-3",
+  "feature": "Punch card, 3 rewards",
+  "summary": "A reward every 3 qualifying purchases, up to 3 rewards. The bar resets after each reward.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "0 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "1 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "2 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "0 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "1 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "2 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 0,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "0 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 1,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "1 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "punch-3",
+        "attributes": {
+          "name": "Donut Depot",
+          "description": "Donut Depot sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "FLAT",
+            "value": 4
+          },
+          "maxRedemptions": 3,
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/punch-3.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Make 3 purchases to earn up to 3 times",
+            "longDescription": "Make a qualifying purchase to advance your progress bar toward your next reward. Earn a reward every 3 purchases. Earn $4.00 cash back at Donut Depot with your eligible card. Offer is redeemable up to 3 times and valid for in-store purchases only.",
+            "baseReward": "$4.00 cash back",
+            "progressBar": {
+              "total": 3,
+              "currentProgress": 2,
+              "label": "",
+              "segmented": true,
+              "labels": {
+                "default": {
+                  "left": "",
+                  "right": "2 of 3"
+                }
+              },
+              "segments": {
+                "default": {
+                  "position": "LEFT",
+                  "selection": "CURRENT_AND_BELOW"
+                },
+                "progress": [
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 1,
+                    "total": 1
+                  },
+                  {
+                    "completed": 0,
+                    "total": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled. The API no longer returns this offer: the cardholder has earned every reward it offers.",
+      "offer": null
+    }
+  ]
+}

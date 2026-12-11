@@ -1,0 +1,95 @@
+{
+  "offerId": "supply-amount",
+  "feature": "Limited supply (reward $)",
+  "summary": "A shared reward budget in dollars. The offer ends once the budget is paid out.",
+  "steps": [
+    {
+      "label": "Start",
+      "action": null,
+      "event": null,
+      "note": "The offer as your app first loads it.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "supply-amount",
+        "attributes": {
+          "name": "Circuit Electronics",
+          "description": "Circuit Electronics sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 8
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/supply-amount.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Only $12.5k redemptions remain",
+            "longDescription": "Only $12.5k redemptions remain. This offer ends once all available redemptions have been claimed.",
+            "baseReward": "8% cash back",
+            "tags": [
+              "Limited supply"
+            ],
+            "detailTags": [
+              "Limited supply"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "label": "Purchase · reward earned",
+      "action": "Make a purchase",
+      "event": "purchase",
+      "note": "The purchase earned a reward. Your app re-fetched offers after the purchase settled.",
+      "offer": {
+        "type": "standardOffer",
+        "id": "supply-amount",
+        "attributes": {
+          "name": "Circuit Electronics",
+          "description": "Circuit Electronics sample offer.",
+          "terms": "Sample terms. Excludes gift cards and taxes.",
+          "purchaseChannel": [
+            "ONLINE",
+            "INSTORE"
+          ],
+          "userReward": {
+            "type": "PERCENT",
+            "value": 8
+          },
+          "assets": [
+            {
+              "type": "IMG_VIEW",
+              "url": "/logos/supply-amount.svg"
+            }
+          ],
+          "startDate": "2026-10-01T00:00:00Z",
+          "expirationDate": "2027-12-31T23:59:59Z",
+          "websiteUrl": "https://example.com",
+          "isTargeted": false,
+          "components": {
+            "shortDescription": "Only $12.5k redemptions remain",
+            "longDescription": "Only $12.5k redemptions remain. This offer ends once all available redemptions have been claimed.",
+            "baseReward": "8% cash back",
+            "tags": [
+              "Limited supply"
+            ],
+            "detailTags": [
+              "Limited supply"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
